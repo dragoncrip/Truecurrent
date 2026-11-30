@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-11-30T00:58:07.161109+00:00",
+  "updated_at": "2026-11-30T09:47:44.442174+00:00",
   "count": 307,
   "data": [
+    {
+      "ticker": "DYDX/USDC PERP",
+      "marketId": "0x59bc9dac7c4d4aa59c603a6dae46a12575ac62b52520052a063ce37ebe4272a5",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 518.71,
+      "avg_3d_annualized_%": 544.27,
+      "avg_24h_annualized_%": 544.77,
+      "current_funding_annualized_%": 547.5,
+      "stability": 100,
+      "score": 518.71,
+      "volume_24h": 220125.57
+    },
     {
       "ticker": "XPL/USDC PERP",
       "marketId": "0x2b1c487c92a3b92249bc6da0848e8691101e2f81402ac5615ee1b024dd56a12e",
@@ -12,619 +24,631 @@
       "current_funding_annualized_%": -547.5,
       "stability": 100,
       "score": 513.32,
-      "volume_24h": 76066.09
-    },
-    {
-      "ticker": "DYDX/USDC PERP",
-      "marketId": "0x59bc9dac7c4d4aa59c603a6dae46a12575ac62b52520052a063ce37ebe4272a5",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 489.57,
-      "avg_3d_annualized_%": 544.27,
-      "avg_24h_annualized_%": 544.77,
-      "current_funding_annualized_%": 547.5,
-      "stability": 100,
-      "score": 489.57,
-      "volume_24h": 220126.62
+      "volume_24h": 76064.87
     },
     {
       "ticker": "APE/USDC PERP",
       "marketId": "0x504bf606268cca5fd3dac7419c75a3a6527e65589f0b96b9480e2416ec1367ca",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 478.42,
+      "avg_7d_annualized_%": 507.55,
       "avg_3d_annualized_%": 547.5,
       "avg_24h_annualized_%": 547.5,
       "current_funding_annualized_%": 547.5,
       "stability": 100,
-      "score": 478.42,
-      "volume_24h": 59898.14
+      "score": 507.55,
+      "volume_24h": 59897.73
     },
     {
       "ticker": "LUNC/USDC PERP",
       "marketId": "0xf7ab5e5ed92d3a2cccd4b0bfb312b9b19abb9003f2c833b61afedbd89077455b",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -465.93,
+      "avg_7d_annualized_%": -475.84,
       "avg_3d_annualized_%": -547.5,
       "avg_24h_annualized_%": -547.5,
       "current_funding_annualized_%": -547.5,
       "stability": 100,
-      "score": 465.93,
-      "volume_24h": 918.26
+      "score": 475.84,
+      "volume_24h": 918.1
     },
     {
       "ticker": "FLOKI/USDC PERP",
       "marketId": "0x2c9eff4eccf72313b9cc30a7067c0a0ba3157c9567e73f2f2d6371aaff71ffcb",
       "type": "CRYPTO",
       "avg_7d_annualized_%": -455.27,
-      "avg_3d_annualized_%": -447.99,
+      "avg_3d_annualized_%": -509.23,
       "avg_24h_annualized_%": -547.5,
       "current_funding_annualized_%": -547.5,
       "stability": 100,
       "score": 455.27,
-      "volume_24h": 252817.65
+      "volume_24h": 252817.6
     },
     {
       "ticker": "CVX/USDC PERP",
       "marketId": "0x32888951480831259f8552c233fdc815142ca1760fbb541436070fbdae14d993",
       "type": "CRYPTO",
       "avg_7d_annualized_%": 445.27,
-      "avg_3d_annualized_%": 533.96,
-      "avg_24h_annualized_%": 512.69,
+      "avg_3d_annualized_%": 535.9,
+      "avg_24h_annualized_%": 537.87,
       "current_funding_annualized_%": 547.5,
       "stability": 100,
       "score": 445.27,
-      "volume_24h": 304413.41
-    },
-    {
-      "ticker": "CAKE/USDC PERP",
-      "marketId": "0xb053195c190b18a6be43af13b8dbfc7d2c816dfb98948d237644586349baf6c6",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 428.32,
-      "avg_3d_annualized_%": 488.29,
-      "avg_24h_annualized_%": 538.24,
-      "current_funding_annualized_%": 547.5,
-      "stability": 100,
-      "score": 428.32,
-      "volume_24h": 315385.47
+      "volume_24h": 303422.65
     },
     {
       "ticker": "OKB/USDC PERP",
       "marketId": "0xa3c35bcb5289db9576f524a3e5ea030c158f4c5b01a70952fbc8b438988ef198",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -377.66,
+      "avg_7d_annualized_%": -407.18,
       "avg_3d_annualized_%": -545.93,
       "avg_24h_annualized_%": -547.5,
       "current_funding_annualized_%": -547.5,
       "stability": 100,
-      "score": 377.66,
-      "volume_24h": 143.68
+      "score": 407.18,
+      "volume_24h": 116.84
     },
     {
-      "ticker": "IO/USDC PERP",
-      "marketId": "0x3afa6e3e610e4c6464ba81eac88a9958712cb02cc90852414dcc02784694e3f9",
+      "ticker": "CAKE/USDC PERP",
+      "marketId": "0xb053195c190b18a6be43af13b8dbfc7d2c816dfb98948d237644586349baf6c6",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -269.2,
-      "avg_3d_annualized_%": -256.67,
-      "avg_24h_annualized_%": -253.1,
-      "current_funding_annualized_%": -259.64,
-      "stability": 100,
-      "score": 269.2,
-      "volume_24h": 295745.32
-    },
-    {
-      "ticker": "TWT/USDC PERP",
-      "marketId": "0x47c5c22a0eec3a9c275d282a1c67b5f1ec277174aeb1804d21fd03589faa55f9",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -262.42,
-      "avg_3d_annualized_%": -216.33,
-      "avg_24h_annualized_%": -214.9,
-      "current_funding_annualized_%": -205.0,
-      "stability": 100,
-      "score": 262.42,
-      "volume_24h": 102.44
+      "avg_7d_annualized_%": 447.74,
+      "avg_3d_annualized_%": 510.95,
+      "avg_24h_annualized_%": 470.26,
+      "current_funding_annualized_%": 3.65,
+      "stability": 78,
+      "score": 349.24,
+      "volume_24h": 315363.68
     },
     {
       "ticker": "FIL/USDC PERP",
       "marketId": "0xf31cfea157a343462fd5388cc77738339951340c3ab221708cf2ec285c4defc7",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 258.84,
+      "avg_7d_annualized_%": 287.97,
       "avg_3d_annualized_%": 539.88,
-      "avg_24h_annualized_%": 524.63,
+      "avg_24h_annualized_%": 547.24,
       "current_funding_annualized_%": 547.5,
       "stability": 100,
-      "score": 258.84,
-      "volume_24h": 210420.87
+      "score": 287.97,
+      "volume_24h": 209932.75
     },
     {
-      "ticker": "NEIRO/USDC PERP",
-      "marketId": "0x1414729cb335c2bf55f48c3ad0097bf871b5af557da8365468675d7ad6b62250",
+      "ticker": "IO/USDC PERP",
+      "marketId": "0x3afa6e3e610e4c6464ba81eac88a9958712cb02cc90852414dcc02784694e3f9",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -233.23,
-      "avg_3d_annualized_%": -211.79,
-      "avg_24h_annualized_%": -194.7,
-      "current_funding_annualized_%": -102.04,
-      "stability": 99,
-      "score": 230.9,
-      "volume_24h": 83216.06
+      "avg_7d_annualized_%": -269.4,
+      "avg_3d_annualized_%": -257.62,
+      "avg_24h_annualized_%": -244.02,
+      "current_funding_annualized_%": -232.62,
+      "stability": 100,
+      "score": 269.4,
+      "volume_24h": 295746.67
+    },
+    {
+      "ticker": "TWT/USDC PERP",
+      "marketId": "0x47c5c22a0eec3a9c275d282a1c67b5f1ec277174aeb1804d21fd03589faa55f9",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -244.97,
+      "avg_3d_annualized_%": -219.56,
+      "avg_24h_annualized_%": -219.18,
+      "current_funding_annualized_%": -308.9,
+      "stability": 100,
+      "score": 244.97,
+      "volume_24h": 101.68
     },
     {
       "ticker": "UNI/USDC PERP",
       "marketId": "0x1766d9d61fd40613b9a7ee53f34ebe3c22debe1351af656ac32bdfab5afceb91",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 217.18,
-      "avg_3d_annualized_%": 425.62,
-      "avg_24h_annualized_%": 519.63,
+      "avg_7d_annualized_%": 246.23,
+      "avg_3d_annualized_%": 469.38,
+      "avg_24h_annualized_%": 519.09,
       "current_funding_annualized_%": 547.5,
-      "stability": 97,
-      "score": 210.66,
-      "volume_24h": 310421.25
-    },
-    {
-      "ticker": "FLUID/USDC PERP",
-      "marketId": "0xb345ddbfa97678e0702ba804bfe1cc2c6197fdf07c93f7b38919be3f6f81a420",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -191.67,
-      "avg_3d_annualized_%": -218.76,
-      "avg_24h_annualized_%": -208.26,
-      "current_funding_annualized_%": -125.45,
-      "stability": 100,
-      "score": 191.67,
-      "volume_24h": 205.62
-    },
-    {
-      "ticker": "LQTY/USDC PERP",
-      "marketId": "0x8e41a2658c3b384463b995e0cfb466816c7bf79ea943e9789cda42dec6989709",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -271.01,
-      "avg_3d_annualized_%": -314.75,
-      "avg_24h_annualized_%": 150.74,
-      "current_funding_annualized_%": 547.5,
-      "stability": 69,
-      "score": 187.0,
-      "volume_24h": 50884.35
-    },
-    {
-      "ticker": "STRK/USDC PERP",
-      "marketId": "0x7ffeaa2e0ca3c21b9c45124413ef4f6937e0720d656ba28434da957444fbe397",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -180.24,
-      "avg_3d_annualized_%": -191.1,
-      "avg_24h_annualized_%": -191.61,
-      "current_funding_annualized_%": -207.52,
-      "stability": 100,
-      "score": 180.24,
-      "volume_24h": 318917.37
+      "stability": 99,
+      "score": 243.77,
+      "volume_24h": 318877.91
     },
     {
       "ticker": "MOVE/USDC PERP",
       "marketId": "0x993b2833f9fd4818f1c18e029d07dc5afc9d09e4d1dd9de7399dc61efb715dd7",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 194.65,
-      "avg_3d_annualized_%": 334.43,
+      "avg_7d_annualized_%": 223.79,
+      "avg_3d_annualized_%": 441.52,
       "avg_24h_annualized_%": 547.5,
       "current_funding_annualized_%": 547.5,
-      "stability": 92,
-      "score": 179.08,
-      "volume_24h": 100149.94
+      "stability": 97,
+      "score": 217.08,
+      "volume_24h": 97269.02
+    },
+    {
+      "ticker": "NEIRO/USDC PERP",
+      "marketId": "0x1414729cb335c2bf55f48c3ad0097bf871b5af557da8365468675d7ad6b62250",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -229.33,
+      "avg_3d_annualized_%": -250.78,
+      "avg_24h_annualized_%": -277.87,
+      "current_funding_annualized_%": -547.5,
+      "stability": 90,
+      "score": 206.4,
+      "volume_24h": 83213.97
+    },
+    {
+      "ticker": "FLUID/USDC PERP",
+      "marketId": "0xb345ddbfa97678e0702ba804bfe1cc2c6197fdf07c93f7b38919be3f6f81a420",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -218.3,
+      "avg_3d_annualized_%": -258.31,
+      "avg_24h_annualized_%": -302.95,
+      "current_funding_annualized_%": -547.5,
+      "stability": 91,
+      "score": 198.65,
+      "volume_24h": 725.01
+    },
+    {
+      "ticker": "STRK/USDC PERP",
+      "marketId": "0x7ffeaa2e0ca3c21b9c45124413ef4f6937e0720d656ba28434da957444fbe397",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -191.98,
+      "avg_3d_annualized_%": -195.1,
+      "avg_24h_annualized_%": -196.37,
+      "current_funding_annualized_%": -286.73,
+      "stability": 100,
+      "score": 191.98,
+      "volume_24h": 318914.84
     },
     {
       "ticker": "REZ/USDC PERP",
       "marketId": "0x8a5b561ee90e2fcf4587a690e24dde4a806e46d7b65afa9cf818e29ffe01ae79",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -173.95,
-      "avg_3d_annualized_%": -350.24,
-      "avg_24h_annualized_%": -230.87,
-      "current_funding_annualized_%": -311.74,
-      "stability": 100,
-      "score": 173.95,
-      "volume_24h": 36213.03
+      "avg_7d_annualized_%": -202.07,
+      "avg_3d_annualized_%": -378.28,
+      "avg_24h_annualized_%": -319.84,
+      "current_funding_annualized_%": -547.5,
+      "stability": 94,
+      "score": 189.95,
+      "volume_24h": 36175.94
     },
     {
       "ticker": "SKY/USDC PERP",
       "marketId": "0xac6bcb0ad6de2b58ba89a2aa0fd316f688e1c372bc88290f9507c61eeab52bb4",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 161.64,
-      "avg_3d_annualized_%": 383.85,
+      "avg_7d_annualized_%": 191.39,
+      "avg_3d_annualized_%": 451.83,
       "avg_24h_annualized_%": 524.23,
       "current_funding_annualized_%": 547.5,
-      "stability": 91,
-      "score": 147.09,
-      "volume_24h": 344839.18
+      "stability": 95,
+      "score": 181.82,
+      "volume_24h": 344595.89
     },
     {
       "ticker": "NEAR/USDC PERP",
       "marketId": "0x8e0c2e28b065a5e8da93ada8ef6e7ff23e42c62470c14bca3b6059638f9ccf4e",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 156.81,
-      "avg_3d_annualized_%": 417.57,
+      "avg_7d_annualized_%": 185.95,
+      "avg_3d_annualized_%": 485.55,
       "avg_24h_annualized_%": 547.5,
       "current_funding_annualized_%": 547.5,
-      "stability": 91,
-      "score": 142.7,
-      "volume_24h": 305840.42
-    },
-    {
-      "ticker": "TAIKO/USDC PERP",
-      "marketId": "0xcfc53ecdb6bdd3fbf36a5837b446161a59ae8cf9bfcdcc52e75bca27aea8919e",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -128.24,
-      "avg_3d_annualized_%": -125.68,
-      "avg_24h_annualized_%": -128.83,
-      "current_funding_annualized_%": -102.77,
-      "stability": 100,
-      "score": 128.24,
-      "volume_24h": 259374.09
-    },
-    {
-      "ticker": "GRAM/USDC PERP",
-      "marketId": "0xcf40fa9f6f7ee66e71d3750d8fb8a69b85cd084c628d804db477274652e6c693",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -122.43,
-      "avg_3d_annualized_%": -147.77,
-      "avg_24h_annualized_%": -156.22,
-      "current_funding_annualized_%": -143.08,
-      "stability": 100,
-      "score": 122.43,
-      "volume_24h": 275494.91
-    },
-    {
-      "ticker": "WLD/USDC PERP",
-      "marketId": "0x86a0c374e7abb7cfb916c1b40b0c6018d1ad0d657f12225acee776834add738d",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 135.56,
-      "avg_3d_annualized_%": 316.01,
-      "avg_24h_annualized_%": 547.5,
-      "current_funding_annualized_%": 547.5,
-      "stability": 87,
-      "score": 117.94,
-      "volume_24h": 319539.28
-    },
-    {
-      "ticker": "XTZ/USDC PERP",
-      "marketId": "0x762997886d8c2e159a2edf372dfa5a4e679b37e89cffb3a4717812062f8b651d",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -133.76,
-      "avg_3d_annualized_%": -312.06,
-      "avg_24h_annualized_%": -547.5,
-      "current_funding_annualized_%": -547.5,
-      "stability": 86,
-      "score": 115.03,
-      "volume_24h": 138612.89
+      "stability": 94,
+      "score": 174.79,
+      "volume_24h": 305840.3
     },
     {
       "ticker": "SAND/USDC PERP",
       "marketId": "0x7cc7a591783edfc16faac20ad71c01109466e4521d07713c3a66119434b8716d",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -122.09,
-      "avg_3d_annualized_%": -533.35,
+      "avg_7d_annualized_%": -180.75,
+      "avg_3d_annualized_%": -547.5,
       "avg_24h_annualized_%": -547.5,
       "current_funding_annualized_%": -547.5,
-      "stability": 89,
-      "score": 108.66,
-      "volume_24h": 184636.91
+      "stability": 94,
+      "score": 169.91,
+      "volume_24h": 184636.41
     },
     {
-      "ticker": "BERA/USDC PERP",
-      "marketId": "0xcb036f44ab932a66cd1abd46091d07bda68b5fb9a4c72010a5780030f84bc414",
+      "ticker": "LQTY/USDC PERP",
+      "marketId": "0x8e41a2658c3b384463b995e0cfb466816c7bf79ea943e9789cda42dec6989709",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -104.45,
-      "avg_3d_annualized_%": -220.22,
-      "avg_24h_annualized_%": -235.61,
-      "current_funding_annualized_%": -257.7,
-      "stability": 98,
-      "score": 102.36,
-      "volume_24h": 68310.29
+      "avg_7d_annualized_%": -241.88,
+      "avg_3d_annualized_%": -177.88,
+      "avg_24h_annualized_%": 541.12,
+      "current_funding_annualized_%": 547.5,
+      "stability": 69,
+      "score": 166.9,
+      "volume_24h": 33841.55
     },
     {
-      "ticker": "TAO/USDC PERP",
-      "marketId": "0xae60d32c901e0fcd36951ad9c80947e6a3206d0fabe089064fba5b4dbe87c088",
+      "ticker": "XTZ/USDC PERP",
+      "marketId": "0x762997886d8c2e159a2edf372dfa5a4e679b37e89cffb3a4717812062f8b651d",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 95.8,
-      "avg_3d_annualized_%": 113.4,
-      "avg_24h_annualized_%": 119.36,
-      "current_funding_annualized_%": 126.74,
+      "avg_7d_annualized_%": -163.29,
+      "avg_3d_annualized_%": -383.77,
+      "avg_24h_annualized_%": -547.5,
+      "current_funding_annualized_%": -547.5,
+      "stability": 91,
+      "score": 148.59,
+      "volume_24h": 136771.25
+    },
+    {
+      "ticker": "WLD/USDC PERP",
+      "marketId": "0x86a0c374e7abb7cfb916c1b40b0c6018d1ad0d657f12225acee776834add738d",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 167.34,
+      "avg_3d_annualized_%": 383.99,
+      "avg_24h_annualized_%": 547.5,
+      "current_funding_annualized_%": 119.57,
+      "stability": 78,
+      "score": 130.53,
+      "volume_24h": 317315.57
+    },
+    {
+      "ticker": "GRAM/USDC PERP",
+      "marketId": "0xcf40fa9f6f7ee66e71d3750d8fb8a69b85cd084c628d804db477274652e6c693",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -127.49,
+      "avg_3d_annualized_%": -146.84,
+      "avg_24h_annualized_%": -145.57,
+      "current_funding_annualized_%": -136.04,
       "stability": 100,
-      "score": 95.8,
-      "volume_24h": 216314.43
-    },
-    {
-      "ticker": "H/USDC PERP",
-      "marketId": "0xef72e65b7ad97e93808433bda438c2e86afc9b82c4e8d9c99c8622fd5d1cb3cb",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 222.14,
-      "avg_3d_annualized_%": 107.83,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 43,
-      "score": 95.52,
-      "volume_24h": 0.0
-    },
-    {
-      "ticker": "XMR/USDC PERP",
-      "marketId": "0x771addc2a9701879fc3953846316b2b278964885668eb4ef3d7a857ecbbd7ef7",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -92.21,
-      "avg_3d_annualized_%": -156.5,
-      "avg_24h_annualized_%": -156.06,
-      "current_funding_annualized_%": -128.66,
-      "stability": 100,
-      "score": 92.21,
-      "volume_24h": 10649.46
-    },
-    {
-      "ticker": "SUI/USDC PERP",
-      "marketId": "0xcf98ddf04e0d858561f0ecdfbf2ea4bcf8fd60f78481f78a7454b35ec6faf2ea",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 88.74,
-      "avg_3d_annualized_%": 95.96,
-      "avg_24h_annualized_%": 101.58,
-      "current_funding_annualized_%": 102.71,
-      "stability": 100,
-      "score": 88.74,
-      "volume_24h": 2998.64
+      "score": 127.49,
+      "volume_24h": 275482.23
     },
     {
       "ticker": "JUP/USDC PERP",
       "marketId": "0xca2435ecd0bbd36bb26cda0606c3f1474e3696bf89399fa9ffde2f2636c25876",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 99.85,
-      "avg_3d_annualized_%": 382.05,
-      "avg_24h_annualized_%": 486.14,
+      "avg_7d_annualized_%": 133.28,
+      "avg_3d_annualized_%": 450.03,
+      "avg_24h_annualized_%": 540.09,
       "current_funding_annualized_%": 547.5,
-      "stability": 86,
-      "score": 85.87,
-      "volume_24h": 90010.3
+      "stability": 90,
+      "score": 119.95,
+      "volume_24h": 89102.44
+    },
+    {
+      "ticker": "BERA/USDC PERP",
+      "marketId": "0xcb036f44ab932a66cd1abd46091d07bda68b5fb9a4c72010a5780030f84bc414",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -114.92,
+      "avg_3d_annualized_%": -219.99,
+      "avg_24h_annualized_%": -216.39,
+      "current_funding_annualized_%": -168.22,
+      "stability": 100,
+      "score": 114.92,
+      "volume_24h": 68309.21
+    },
+    {
+      "ticker": "TAIKO/USDC PERP",
+      "marketId": "0xcfc53ecdb6bdd3fbf36a5837b446161a59ae8cf9bfcdcc52e75bca27aea8919e",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -134.85,
+      "avg_3d_annualized_%": -127.22,
+      "avg_24h_annualized_%": -125.09,
+      "current_funding_annualized_%": -326.47,
+      "stability": 84,
+      "score": 113.27,
+      "volume_24h": 259332.06
+    },
+    {
+      "ticker": "TAO/USDC PERP",
+      "marketId": "0xae60d32c901e0fcd36951ad9c80947e6a3206d0fabe089064fba5b4dbe87c088",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 96.78,
+      "avg_3d_annualized_%": 116.37,
+      "avg_24h_annualized_%": 122.96,
+      "current_funding_annualized_%": 127.84,
+      "stability": 100,
+      "score": 96.78,
+      "volume_24h": 216282.49
+    },
+    {
+      "ticker": "SUI/USDC PERP",
+      "marketId": "0xcf98ddf04e0d858561f0ecdfbf2ea4bcf8fd60f78481f78a7454b35ec6faf2ea",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 90.1,
+      "avg_3d_annualized_%": 94.17,
+      "avg_24h_annualized_%": 108.39,
+      "current_funding_annualized_%": 123.29,
+      "stability": 100,
+      "score": 90.1,
+      "volume_24h": 3233.82
     },
     {
       "ticker": "WIF/USDC PERP",
       "marketId": "0x142846ceefba05b25d0da3faa67ce6f29a73bf1b2da30d87129b3a16a20d76ec",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 82.28,
-      "avg_3d_annualized_%": 96.95,
-      "avg_24h_annualized_%": 92.07,
-      "current_funding_annualized_%": 116.94,
+      "avg_7d_annualized_%": 87.04,
+      "avg_3d_annualized_%": 95.06,
+      "avg_24h_annualized_%": 93.82,
+      "current_funding_annualized_%": 122.39,
       "stability": 100,
-      "score": 82.28,
-      "volume_24h": 165956.6
+      "score": 87.04,
+      "volume_24h": 165954.78
     },
     {
-      "ticker": "OP/USDC PERP",
-      "marketId": "0xb846b1623674f02ab48faec679d4bd31ed40b6a125f9605be6f99131286e8492",
+      "ticker": "H/USDC PERP",
+      "marketId": "0xef72e65b7ad97e93808433bda438c2e86afc9b82c4e8d9c99c8622fd5d1cb3cb",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -74.46,
-      "avg_3d_annualized_%": -96.18,
-      "avg_24h_annualized_%": -104.11,
-      "current_funding_annualized_%": -86.67,
-      "stability": 100,
-      "score": 74.46,
-      "volume_24h": 304866.27
+      "avg_7d_annualized_%": 203.83,
+      "avg_3d_annualized_%": 75.75,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 38,
+      "score": 77.46,
+      "volume_24h": 0.0
     },
     {
       "ticker": "GRT/USDC PERP",
       "marketId": "0xc3831616297b8ccb3904d3b50a31718c13104e46b6cae457f263773ecedb6405",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -73.05,
-      "avg_3d_annualized_%": -166.61,
-      "avg_24h_annualized_%": -191.57,
-      "current_funding_annualized_%": -150.32,
-      "stability": 97,
-      "score": 70.86,
-      "volume_24h": 129229.23
+      "avg_7d_annualized_%": -97.54,
+      "avg_3d_annualized_%": -223.49,
+      "avg_24h_annualized_%": -268.24,
+      "current_funding_annualized_%": -547.5,
+      "stability": 78,
+      "score": 76.08,
+      "volume_24h": 127856.1
     },
     {
-      "ticker": "TIA/USDC PERP",
-      "marketId": "0xeee0f9cf374a8e20a2d0e20b827984f8a398615cf633fcfdec0323d8c1a4877a",
+      "ticker": "OP/USDC PERP",
+      "marketId": "0xb846b1623674f02ab48faec679d4bd31ed40b6a125f9605be6f99131286e8492",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -68.27,
-      "avg_3d_annualized_%": -96.94,
-      "avg_24h_annualized_%": -70.63,
-      "current_funding_annualized_%": -28.36,
-      "stability": 92,
-      "score": 62.81,
-      "volume_24h": 233080.09
+      "avg_7d_annualized_%": -75.59,
+      "avg_3d_annualized_%": -96.38,
+      "avg_24h_annualized_%": -91.29,
+      "current_funding_annualized_%": -71.46,
+      "stability": 100,
+      "score": 75.59,
+      "volume_24h": 304883.33
+    },
+    {
+      "ticker": "XMR/USDC PERP",
+      "marketId": "0x771addc2a9701879fc3953846316b2b278964885668eb4ef3d7a857ecbbd7ef7",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -92.63,
+      "avg_3d_annualized_%": -148.22,
+      "avg_24h_annualized_%": -87.91,
+      "current_funding_annualized_%": 58.82,
+      "stability": 77,
+      "score": 71.33,
+      "volume_24h": 19487.53
     },
     {
       "ticker": "ZRO/USDC PERP",
       "marketId": "0x5dec5f8bbd072dd1a361c45856516b0cefcbd74b3ea93a2075b5e208395b4136",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -59.07,
-      "avg_3d_annualized_%": -86.62,
-      "avg_24h_annualized_%": -94.74,
-      "current_funding_annualized_%": -118.43,
+      "avg_7d_annualized_%": -65.18,
+      "avg_3d_annualized_%": -89.83,
+      "avg_24h_annualized_%": -94.56,
+      "current_funding_annualized_%": -106.0,
       "stability": 100,
-      "score": 59.07,
-      "volume_24h": 301697.73
+      "score": 65.18,
+      "volume_24h": 301700.81
     },
     {
       "ticker": "PEPE/USDC PERP",
       "marketId": "0xae6a59cf878786e337905f34c6bf0142a3f382d9f6153a91dbb0911e0081e76d",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 58.85,
-      "avg_3d_annualized_%": 83.62,
-      "avg_24h_annualized_%": 81.49,
-      "current_funding_annualized_%": 86.06,
+      "avg_7d_annualized_%": 64.17,
+      "avg_3d_annualized_%": 83.38,
+      "avg_24h_annualized_%": 93.02,
+      "current_funding_annualized_%": 114.16,
       "stability": 100,
-      "score": 58.85,
-      "volume_24h": 122392.17
+      "score": 64.17,
+      "volume_24h": 122439.78
     },
     {
       "ticker": "LAYER/USDC PERP",
       "marketId": "0xed6d8aad45b25a6ba782ea90b3a82d7ed1ac62d7e88f52b52d9ba0b2ff046d5c",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -58.12,
-      "avg_3d_annualized_%": -119.25,
-      "avg_24h_annualized_%": -145.32,
-      "current_funding_annualized_%": -139.2,
-      "stability": 97,
-      "score": 56.38,
-      "volume_24h": 135617.12
+      "avg_7d_annualized_%": -85.21,
+      "avg_3d_annualized_%": -182.48,
+      "avg_24h_annualized_%": -258.65,
+      "current_funding_annualized_%": -547.5,
+      "stability": 73,
+      "score": 62.2,
+      "volume_24h": 135614.84
+    },
+    {
+      "ticker": "TIA/USDC PERP",
+      "marketId": "0xeee0f9cf374a8e20a2d0e20b827984f8a398615cf633fcfdec0323d8c1a4877a",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -66.22,
+      "avg_3d_annualized_%": -89.18,
+      "avg_24h_annualized_%": -34.97,
+      "current_funding_annualized_%": -25.08,
+      "stability": 85,
+      "score": 56.29,
+      "volume_24h": 224827.44
     },
     {
       "ticker": "ZEC/USDC PERP",
       "marketId": "0xecf1cefce2e49ee94b5c16353915e73619b8c15d6670e9661bd2697c3bc9fa98",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -53.28,
-      "avg_3d_annualized_%": -67.0,
-      "avg_24h_annualized_%": -58.19,
-      "current_funding_annualized_%": -61.94,
+      "avg_7d_annualized_%": -54.55,
+      "avg_3d_annualized_%": -76.11,
+      "avg_24h_annualized_%": -68.55,
+      "current_funding_annualized_%": -89.78,
       "stability": 100,
-      "score": 53.28,
-      "volume_24h": 300320.69
+      "score": 54.55,
+      "volume_24h": 300312.28
     },
     {
       "ticker": "PUMP/USDC PERP",
       "marketId": "0xc5a03089cff2aa0364864b428a11654b8e8e34a0476f9cd81f52fe518fde66e1",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -53.27,
-      "avg_3d_annualized_%": -54.94,
-      "avg_24h_annualized_%": -58.5,
-      "current_funding_annualized_%": -40.7,
+      "avg_7d_annualized_%": -52.99,
+      "avg_3d_annualized_%": -56.53,
+      "avg_24h_annualized_%": -56.73,
+      "current_funding_annualized_%": -68.87,
       "stability": 100,
-      "score": 53.27,
-      "volume_24h": 272456.1
+      "score": 52.99,
+      "volume_24h": 272442.1
     },
     {
       "ticker": "AAVE/USDC PERP",
       "marketId": "0x324dd1a31695cb8cd7243f9e04286492653c9c146d7576379fb2848ab7cab76a",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -47.73,
-      "avg_3d_annualized_%": -56.55,
-      "avg_24h_annualized_%": -67.15,
-      "current_funding_annualized_%": -55.12,
+      "avg_7d_annualized_%": -51.27,
+      "avg_3d_annualized_%": -58.07,
+      "avg_24h_annualized_%": -62.83,
+      "current_funding_annualized_%": -39.49,
       "stability": 100,
-      "score": 47.73,
-      "volume_24h": 308632.02
-    },
-    {
-      "ticker": "HYPE/USDC PERP",
-      "marketId": "0x5d379fa10f0a74cd5983391b7391fa72af9cb4c0740a72adb1aed966e78103f3",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 47.04,
-      "avg_3d_annualized_%": 51.36,
-      "avg_24h_annualized_%": 46.13,
-      "current_funding_annualized_%": 34.55,
-      "stability": 100,
-      "score": 47.04,
-      "volume_24h": 10974.29
-    },
-    {
-      "ticker": "WLFI/USDC PERP",
-      "marketId": "0x3d39fcb2ccfe95921df5860133e7eb06bcbeccfc3cdd99774c54666589b2ef43",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -163.68,
-      "avg_3d_annualized_%": -48.79,
-      "avg_24h_annualized_%": -22.34,
-      "current_funding_annualized_%": 3.65,
-      "stability": 27,
-      "score": 44.19,
-      "volume_24h": 40948.18
+      "score": 51.27,
+      "volume_24h": 308120.07
     },
     {
       "ticker": "LTC/USDC PERP",
       "marketId": "0x4b5d6df8a6f9265dea1e0451493c067f1cfd80b2377ffe912d23ca9c7f24973e",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 41.49,
-      "avg_3d_annualized_%": 65.52,
-      "avg_24h_annualized_%": 63.13,
-      "current_funding_annualized_%": 70.79,
+      "avg_7d_annualized_%": 48.07,
+      "avg_3d_annualized_%": 65.63,
+      "avg_24h_annualized_%": 66.98,
+      "current_funding_annualized_%": 73.34,
       "stability": 100,
-      "score": 41.49,
-      "volume_24h": 233346.37
+      "score": 48.07,
+      "volume_24h": 233369.46
+    },
+    {
+      "ticker": "HYPE/USDC PERP",
+      "marketId": "0x5d379fa10f0a74cd5983391b7391fa72af9cb4c0740a72adb1aed966e78103f3",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 47.99,
+      "avg_3d_annualized_%": 45.33,
+      "avg_24h_annualized_%": 45.98,
+      "current_funding_annualized_%": 58.72,
+      "stability": 100,
+      "score": 47.99,
+      "volume_24h": 7557.88
+    },
+    {
+      "ticker": "COIN/USDC PERP",
+      "marketId": "0x64346a936e6161c5064574e549ffa2e66837c5632aa8e74429f716c9dff44a59",
+      "type": "RWA",
+      "avg_7d_annualized_%": -43.66,
+      "avg_3d_annualized_%": -44.43,
+      "avg_24h_annualized_%": -38.79,
+      "current_funding_annualized_%": -48.18,
+      "stability": 100,
+      "score": 43.66,
+      "volume_24h": 165504.95
+    },
+    {
+      "ticker": "AVAX/USDC PERP",
+      "marketId": "0xc27b4c131562c9b0d3ddcec8cd627dd1199422051adaa2e5986bb605734b5ccc",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 51.91,
+      "avg_3d_annualized_%": 47.83,
+      "avg_24h_annualized_%": -53.54,
+      "current_funding_annualized_%": -84.02,
+      "stability": 83,
+      "score": 43.09,
+      "volume_24h": 219139.18
+    },
+    {
+      "ticker": "SOL/USDC PERP",
+      "marketId": "0x291f404810c663e5fdd68b50454c1014760227842d420a2315f88311efe6ec41",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -41.81,
+      "avg_3d_annualized_%": -53.41,
+      "avg_24h_annualized_%": -51.57,
+      "current_funding_annualized_%": -45.49,
+      "stability": 100,
+      "score": 41.81,
+      "volume_24h": 4625.09
+    },
+    {
+      "ticker": "PENGU/USDC PERP",
+      "marketId": "0xc7533ced28e21087f20b0a42a86a9c95fd0e3924329b10dfd217d26692c6d60d",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 58.31,
+      "avg_3d_annualized_%": 133.1,
+      "avg_24h_annualized_%": 393.19,
+      "current_funding_annualized_%": 547.5,
+      "stability": 69,
+      "score": 40.23,
+      "volume_24h": 215009.87
     },
     {
       "ticker": "CRCL/USDC PERP",
       "marketId": "0x99c6d0dcc67e95dd9be29a6b393aa0bf6ccc07361dad9e4aec7897d90aeacf4b",
       "type": "RWA",
       "avg_7d_annualized_%": 38.25,
-      "avg_3d_annualized_%": 30.2,
-      "avg_24h_annualized_%": 29.14,
+      "avg_3d_annualized_%": 30.44,
+      "avg_24h_annualized_%": 40.76,
       "current_funding_annualized_%": 48.18,
       "stability": 100,
       "score": 38.25,
-      "volume_24h": 25088.08
-    },
-    {
-      "ticker": "COIN/USDC PERP",
-      "marketId": "0x64346a936e6161c5064574e549ffa2e66837c5632aa8e74429f716c9dff44a59",
-      "type": "RWA",
-      "avg_7d_annualized_%": -39.58,
-      "avg_3d_annualized_%": -45.41,
-      "avg_24h_annualized_%": -41.71,
-      "current_funding_annualized_%": -14.74,
-      "stability": 94,
-      "score": 37.21,
-      "volume_24h": 158254.38
-    },
-    {
-      "ticker": "SOL/USDC PERP",
-      "marketId": "0x291f404810c663e5fdd68b50454c1014760227842d420a2315f88311efe6ec41",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -36.65,
-      "avg_3d_annualized_%": -52.42,
-      "avg_24h_annualized_%": -57.45,
-      "current_funding_annualized_%": -46.47,
-      "stability": 100,
-      "score": 36.65,
-      "volume_24h": 8544.97
-    },
-    {
-      "ticker": "DOGE/USDC PERP",
-      "marketId": "0xb562b7a440a435e0065d1a22ab74f1f40f25e35476854cd62ee2897c444a287d",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -36.17,
-      "avg_3d_annualized_%": -69.61,
-      "avg_24h_annualized_%": -60.37,
-      "current_funding_annualized_%": -77.42,
-      "stability": 100,
-      "score": 36.17,
-      "volume_24h": 216773.29
+      "volume_24h": 25144.66
     },
     {
       "ticker": "MSTR/USDC PERP",
       "marketId": "0x6c1116fb76358f6c7e3925eb0dc3e66a8e34c77af5b2b79b5c2de60c0bd68d43",
       "type": "RWA",
       "avg_7d_annualized_%": 36.89,
-      "avg_3d_annualized_%": 28.9,
-      "avg_24h_annualized_%": 7.87,
+      "avg_3d_annualized_%": 29.52,
+      "avg_24h_annualized_%": 23.42,
       "current_funding_annualized_%": 48.18,
-      "stability": 84,
-      "score": 30.99,
-      "volume_24h": 140452.19
+      "stability": 99,
+      "score": 36.52,
+      "volume_24h": 141016.68
     },
     {
-      "ticker": "AVAX/USDC PERP",
-      "marketId": "0xc27b4c131562c9b0d3ddcec8cd627dd1199422051adaa2e5986bb605734b5ccc",
+      "ticker": "DOGE/USDC PERP",
+      "marketId": "0xb562b7a440a435e0065d1a22ab74f1f40f25e35476854cd62ee2897c444a287d",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 51.84,
-      "avg_3d_annualized_%": 67.5,
-      "avg_24h_annualized_%": -1.12,
-      "current_funding_annualized_%": -70.55,
-      "stability": 59,
-      "score": 30.59,
-      "volume_24h": 226115.86
+      "avg_7d_annualized_%": -36.52,
+      "avg_3d_annualized_%": -74.5,
+      "avg_24h_annualized_%": -65.66,
+      "current_funding_annualized_%": -69.19,
+      "stability": 100,
+      "score": 36.52,
+      "volume_24h": 167017.82
+    },
+    {
+      "ticker": "WLFI/USDC PERP",
+      "marketId": "0x3d39fcb2ccfe95921df5860133e7eb06bcbeccfc3cdd99774c54666589b2ef43",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -134.48,
+      "avg_3d_annualized_%": -30.39,
+      "avg_24h_annualized_%": -24.61,
+      "current_funding_annualized_%": 3.65,
+      "stability": 26,
+      "score": 34.96,
+      "volume_24h": 41629.52
+    },
+    {
+      "ticker": "NIGHT/USDC PERP",
+      "marketId": "0xc8208842addf64101050b20da6eb3a123b67dee79b01e17dc6b47c7e70a5987d",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -48.23,
+      "avg_3d_annualized_%": -117.35,
+      "avg_24h_annualized_%": -368.55,
+      "current_funding_annualized_%": -547.5,
+      "stability": 66,
+      "score": 31.83,
+      "volume_24h": 1914.34
+    },
+    {
+      "ticker": "ARB/USDC PERP",
+      "marketId": "0x771f3b734d5f6b5a5f0d0584a027655744aba77130ca0ea5090d9332a6586c8b",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -26.75,
+      "avg_3d_annualized_%": -80.61,
+      "avg_24h_annualized_%": -77.16,
+      "current_funding_annualized_%": -82.31,
+      "stability": 94,
+      "score": 25.14,
+      "volume_24h": 302532.14
     },
     {
       "ticker": "RPL/USDC PERP",
       "marketId": "0x79bf711046e1011a5a57d56633573f5f78b8c24bfac2cc9f6e23e221de382706",
       "type": "CRYPTO",
       "avg_7d_annualized_%": -55.72,
-      "avg_3d_annualized_%": -22.47,
+      "avg_3d_annualized_%": -12.04,
       "avg_24h_annualized_%": -30.17,
       "current_funding_annualized_%": 3.65,
-      "stability": 53,
-      "score": 29.53,
+      "stability": 45,
+      "score": 25.07,
       "volume_24h": 324187.52
-    },
-    {
-      "ticker": "ZK/USDC PERP",
-      "marketId": "0xc1c9bd65de01f3b58ec8a3912cfab088c57a79ab8b3108606d2d0d94e023bdb7",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -110.71,
-      "avg_3d_annualized_%": -40.56,
-      "avg_24h_annualized_%": -3.32,
-      "current_funding_annualized_%": 3.65,
-      "stability": 23,
-      "score": 25.46,
-      "volume_24h": 170463.68
     },
     {
       "ticker": "QCOM/USDC PERP",
@@ -636,7 +660,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 24.09,
-      "volume_24h": 100.73
+      "volume_24h": 99.99
     },
     {
       "ticker": "GME/USDC PERP",
@@ -648,7 +672,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 95.41
+      "volume_24h": 94.08
     },
     {
       "ticker": "USDNOK/USDC PERP",
@@ -660,7 +684,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 75.02
+      "volume_24h": 74.06
     },
     {
       "ticker": "OKLO/USDC PERP",
@@ -672,7 +696,19 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 107.12
+      "volume_24h": 101.28
+    },
+    {
+      "ticker": "XOM/USDC PERP",
+      "marketId": "0x9212385ff13f4c922b4a860298472593207f41e26ca894aca9e6dbfc82659fd2",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 23.72,
+      "avg_3d_annualized_%": 24.09,
+      "avg_24h_annualized_%": 24.09,
+      "current_funding_annualized_%": 24.09,
+      "stability": 100,
+      "score": 23.72,
+      "volume_24h": 97.17
     },
     {
       "ticker": "KKR/USDC PERP",
@@ -684,7 +720,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 140.73
+      "volume_24h": 138.78
     },
     {
       "ticker": "XPEV/USDC PERP",
@@ -696,7 +732,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 102.13
+      "volume_24h": 100.64
     },
     {
       "ticker": "SCHW/USDC PERP",
@@ -708,7 +744,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 138.19
+      "volume_24h": 136.27
     },
     {
       "ticker": "C/USDC PERP",
@@ -720,7 +756,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 101.95
+      "volume_24h": 100.54
     },
     {
       "ticker": "TEM/USDC PERP",
@@ -732,7 +768,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 82.11
+      "volume_24h": 81.64
     },
     {
       "ticker": "UBER/USDC PERP",
@@ -744,7 +780,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 96.91
+      "volume_24h": 95.63
     },
     {
       "ticker": "CRDO/USDC PERP",
@@ -756,7 +792,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.72,
-      "volume_24h": 101.58
+      "volume_24h": 99.15
     },
     {
       "ticker": "NVO/USDC PERP",
@@ -768,19 +804,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 23.7,
-      "volume_24h": 90.57
-    },
-    {
-      "ticker": "INJ/USDC PERP",
-      "marketId": "0x790aee464fbbd02cf4476444554c71d1225f7edfe15e6dc7f874c455fd883d31",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 23.68,
-      "avg_3d_annualized_%": 26.29,
-      "avg_24h_annualized_%": 33.64,
-      "current_funding_annualized_%": 25.85,
-      "stability": 100,
-      "score": 23.68,
-      "volume_24h": 5230547.1
+      "volume_24h": 89.32
     },
     {
       "ticker": "WFC/USDC PERP",
@@ -792,7 +816,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 116.16
+      "volume_24h": 114.54
     },
     {
       "ticker": "LYV/USDC PERP",
@@ -804,7 +828,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 103.16
+      "volume_24h": 101.73
     },
     {
       "ticker": "VRT/USDC PERP",
@@ -816,7 +840,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 100.81
+      "volume_24h": 100.53
     },
     {
       "ticker": "SNAP/USDC PERP",
@@ -828,7 +852,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 109.99
+      "volume_24h": 108.46
     },
     {
       "ticker": "PFE/USDC PERP",
@@ -840,7 +864,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 100.91
+      "volume_24h": 11079.76
     },
     {
       "ticker": "AVGO/USDC PERP",
@@ -852,7 +876,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 310665.23
+      "volume_24h": 310659.48
     },
     {
       "ticker": "HIMS/USDC PERP",
@@ -864,7 +888,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 52.76
+      "volume_24h": 68.23
     },
     {
       "ticker": "LULU/USDC PERP",
@@ -876,7 +900,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 99.4
+      "volume_24h": 98.01
     },
     {
       "ticker": "SNOW/USDC PERP",
@@ -888,19 +912,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.59,
-      "volume_24h": 97.51
-    },
-    {
-      "ticker": "XOM/USDC PERP",
-      "marketId": "0x9212385ff13f4c922b4a860298472593207f41e26ca894aca9e6dbfc82659fd2",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 23.56,
-      "avg_3d_annualized_%": 24.09,
-      "avg_24h_annualized_%": 24.09,
-      "current_funding_annualized_%": 24.09,
-      "stability": 100,
-      "score": 23.56,
-      "volume_24h": 95.03
+      "volume_24h": 96.22
     },
     {
       "ticker": "HPE/USDC PERP",
@@ -912,7 +924,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.47,
-      "volume_24h": 90.24
+      "volume_24h": 3340.84
     },
     {
       "ticker": "META/USDC PERP",
@@ -924,7 +936,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.41,
-      "volume_24h": 278170.07
+      "volume_24h": 278169.32
     },
     {
       "ticker": "AAPL/USDC PERP",
@@ -936,7 +948,7 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.23,
-      "volume_24h": 306238.99
+      "volume_24h": 306237.61
     },
     {
       "ticker": "CMG/USDC PERP",
@@ -948,7 +960,19 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 23.23,
-      "volume_24h": 646.1
+      "volume_24h": 649.93
+    },
+    {
+      "ticker": "APT/USDC PERP",
+      "marketId": "0x2c6bd0f72de7fedcd57499286c370742b35c77d21443877099e3724b0e7d69cc",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 27.98,
+      "avg_3d_annualized_%": 23.19,
+      "avg_24h_annualized_%": 30.6,
+      "current_funding_annualized_%": 3.65,
+      "stability": 83,
+      "score": 23.22,
+      "volume_24h": 166358.64
     },
     {
       "ticker": "IBM/USDC PERP",
@@ -960,7 +984,7 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 22.94,
-      "volume_24h": 108.25
+      "volume_24h": 108.21
     },
     {
       "ticker": "PLTR/USDC PERP",
@@ -972,19 +996,67 @@
       "current_funding_annualized_%": -24.09,
       "stability": 100,
       "score": 22.68,
-      "volume_24h": 379457.42
+      "volume_24h": 379531.14
+    },
+    {
+      "ticker": "GOOGL/USDC PERP",
+      "marketId": "0x3a21d9dda2ab2b60d356ee72acffb739bbbe4f4a3e2de37500e42a94f14036c6",
+      "type": "RWA",
+      "avg_7d_annualized_%": -22.4,
+      "avg_3d_annualized_%": -22.13,
+      "avg_24h_annualized_%": -18.64,
+      "current_funding_annualized_%": -24.09,
+      "stability": 100,
+      "score": 22.4,
+      "volume_24h": 87875.34
     },
     {
       "ticker": "MRNA/USDC PERP",
       "marketId": "0x25a3bb93cc0b5dd1bed9ad5f7a565a41fc34697fea44f3505f79be7d464402fa",
       "type": "RWA",
-      "avg_7d_annualized_%": 21.29,
+      "avg_7d_annualized_%": 22.39,
       "avg_3d_annualized_%": 24.09,
       "avg_24h_annualized_%": 24.09,
       "current_funding_annualized_%": 24.09,
       "stability": 100,
-      "score": 21.29,
-      "volume_24h": 167.15
+      "score": 22.39,
+      "volume_24h": 164.99
+    },
+    {
+      "ticker": "INTC/USDC PERP",
+      "marketId": "0x50f6bb0c95b6b6a1b4a4bf7b82e13de934f669a59475f7105595af59bd27bb50",
+      "type": "RWA",
+      "avg_7d_annualized_%": -22.33,
+      "avg_3d_annualized_%": -24.09,
+      "avg_24h_annualized_%": -24.09,
+      "current_funding_annualized_%": -24.09,
+      "stability": 100,
+      "score": 22.33,
+      "volume_24h": 339815.95
+    },
+    {
+      "ticker": "TSLA/USDC PERP",
+      "marketId": "0x802ff0b7a26a1e5f1665f88919b25db52a5b110d11763e427b9b4875e3b74385",
+      "type": "RWA",
+      "avg_7d_annualized_%": -22.06,
+      "avg_3d_annualized_%": -23.09,
+      "avg_24h_annualized_%": -21.08,
+      "current_funding_annualized_%": -24.09,
+      "stability": 100,
+      "score": 22.06,
+      "volume_24h": 330447.02
+    },
+    {
+      "ticker": "INJ/USDC PERP",
+      "marketId": "0x790aee464fbbd02cf4476444554c71d1225f7edfe15e6dc7f874c455fd883d31",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 22.58,
+      "avg_3d_annualized_%": 32.83,
+      "avg_24h_annualized_%": 40.15,
+      "current_funding_annualized_%": 53.34,
+      "stability": 97,
+      "score": 21.9,
+      "volume_24h": 7644525.88
     },
     {
       "ticker": "NBIS/USDC PERP",
@@ -996,79 +1068,43 @@
       "current_funding_annualized_%": 24.09,
       "stability": 100,
       "score": 21.27,
-      "volume_24h": 74844.19
-    },
-    {
-      "ticker": "GOOGL/USDC PERP",
-      "marketId": "0x3a21d9dda2ab2b60d356ee72acffb739bbbe4f4a3e2de37500e42a94f14036c6",
-      "type": "RWA",
-      "avg_7d_annualized_%": -20.76,
-      "avg_3d_annualized_%": -22.42,
-      "avg_24h_annualized_%": -19.51,
-      "current_funding_annualized_%": -13.37,
-      "stability": 100,
-      "score": 20.76,
-      "volume_24h": 84958.92
-    },
-    {
-      "ticker": "TRUMP/USDC PERP",
-      "marketId": "0xff2ff43d84ce9786d8cc342ed6f6f699aef0a5015b7ffd60891448192f8679b7",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 22.79,
-      "avg_3d_annualized_%": 9.46,
-      "avg_24h_annualized_%": 19.43,
-      "current_funding_annualized_%": 34.39,
-      "stability": 89,
-      "score": 20.28,
-      "volume_24h": 118690.21
-    },
-    {
-      "ticker": "INTC/USDC PERP",
-      "marketId": "0x50f6bb0c95b6b6a1b4a4bf7b82e13de934f669a59475f7105595af59bd27bb50",
-      "type": "RWA",
-      "avg_7d_annualized_%": -19.74,
-      "avg_3d_annualized_%": -24.09,
-      "avg_24h_annualized_%": -24.09,
-      "current_funding_annualized_%": -24.09,
-      "stability": 100,
-      "score": 19.74,
-      "volume_24h": 339817.66
-    },
-    {
-      "ticker": "TSLA/USDC PERP",
-      "marketId": "0x802ff0b7a26a1e5f1665f88919b25db52a5b110d11763e427b9b4875e3b74385",
-      "type": "RWA",
-      "avg_7d_annualized_%": -19.51,
-      "avg_3d_annualized_%": -23.15,
-      "avg_24h_annualized_%": -21.27,
-      "current_funding_annualized_%": -21.93,
-      "stability": 100,
-      "score": 19.51,
-      "volume_24h": 330424.99
-    },
-    {
-      "ticker": "ARB/USDC PERP",
-      "marketId": "0x771f3b734d5f6b5a5f0d0584a027655744aba77130ca0ea5090d9332a6586c8b",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -20.82,
-      "avg_3d_annualized_%": -80.32,
-      "avg_24h_annualized_%": -82.04,
-      "current_funding_annualized_%": -81.8,
-      "stability": 90,
-      "score": 18.74,
-      "volume_24h": 302572.9
+      "volume_24h": 74841.95
     },
     {
       "ticker": "SHAZ/USDC PERP",
       "marketId": "0xed1704b8154a3503bedc439cce636e08ae7df484d92e21c44e1714ca5a76ede3",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 18.65,
+      "avg_7d_annualized_%": 19.74,
       "avg_3d_annualized_%": 24.09,
       "avg_24h_annualized_%": 24.09,
       "current_funding_annualized_%": 24.09,
       "stability": 100,
-      "score": 18.65,
-      "volume_24h": 101.83
+      "score": 19.74,
+      "volume_24h": 68815.18
+    },
+    {
+      "ticker": "AMD/USDC PERP",
+      "marketId": "0xe19487e57bb19612273e8df2cbaa011906fa6c3aa5b1cefa975b61a732dd1612",
+      "type": "RWA",
+      "avg_7d_annualized_%": 19.4,
+      "avg_3d_annualized_%": 21.89,
+      "avg_24h_annualized_%": 23.44,
+      "current_funding_annualized_%": 24.09,
+      "stability": 100,
+      "score": 19.4,
+      "volume_24h": 176.13
+    },
+    {
+      "ticker": "MCD/USDC PERP",
+      "marketId": "0x167ba8422df84ce2b507cd459e1f79baf737e4e1a592d91f5bbe371f72f23255",
+      "type": "RWA",
+      "avg_7d_annualized_%": 19.26,
+      "avg_3d_annualized_%": 24.09,
+      "avg_24h_annualized_%": 24.09,
+      "current_funding_annualized_%": 24.09,
+      "stability": 100,
+      "score": 19.26,
+      "volume_24h": 1495.16
     },
     {
       "ticker": "DRIFT/USDC PERP",
@@ -1083,100 +1119,76 @@
       "volume_24h": 57057.38
     },
     {
-      "ticker": "MCD/USDC PERP",
-      "marketId": "0x167ba8422df84ce2b507cd459e1f79baf737e4e1a592d91f5bbe371f72f23255",
-      "type": "RWA",
-      "avg_7d_annualized_%": 18.14,
-      "avg_3d_annualized_%": 23.42,
-      "avg_24h_annualized_%": 24.09,
-      "current_funding_annualized_%": 24.09,
-      "stability": 100,
-      "score": 18.14,
-      "volume_24h": 103.93
+      "ticker": "TRUMP/USDC PERP",
+      "marketId": "0xff2ff43d84ce9786d8cc342ed6f6f699aef0a5015b7ffd60891448192f8679b7",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 18.54,
+      "avg_3d_annualized_%": 9.22,
+      "avg_24h_annualized_%": 17.63,
+      "current_funding_annualized_%": 11.61,
+      "stability": 99,
+      "score": 18.35,
+      "volume_24h": 116716.39
     },
     {
       "ticker": "BNB/USDC PERP",
       "marketId": "0x3ceb3579ed75d237547590471c5fe69c23dab30afb7bc338d24dd0b25af73c9f",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -17.64,
-      "avg_3d_annualized_%": -16.42,
-      "avg_24h_annualized_%": -21.38,
-      "current_funding_annualized_%": -15.84,
+      "avg_7d_annualized_%": -17.66,
+      "avg_3d_annualized_%": -17.43,
+      "avg_24h_annualized_%": -17.2,
+      "current_funding_annualized_%": -14.65,
       "stability": 100,
-      "score": 17.64,
-      "volume_24h": 313465.26
-    },
-    {
-      "ticker": "AMD/USDC PERP",
-      "marketId": "0xe19487e57bb19612273e8df2cbaa011906fa6c3aa5b1cefa975b61a732dd1612",
-      "type": "RWA",
-      "avg_7d_annualized_%": 16.82,
-      "avg_3d_annualized_%": 21.6,
-      "avg_24h_annualized_%": 23.44,
-      "current_funding_annualized_%": 24.09,
-      "stability": 100,
-      "score": 16.82,
-      "volume_24h": 166.95
-    },
-    {
-      "ticker": "PENGU/USDC PERP",
-      "marketId": "0xc7533ced28e21087f20b0a42a86a9c95fd0e3924329b10dfd217d26692c6d60d",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 29.18,
-      "avg_3d_annualized_%": 65.11,
-      "avg_24h_annualized_%": 189.24,
-      "current_funding_annualized_%": 547.5,
-      "stability": 49,
-      "score": 14.3,
-      "volume_24h": 214939.52
-    },
-    {
-      "ticker": "APT/USDC PERP",
-      "marketId": "0x2c6bd0f72de7fedcd57499286c370742b35c77d21443877099e3724b0e7d69cc",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 27.12,
-      "avg_3d_annualized_%": 21.17,
-      "avg_24h_annualized_%": 26.84,
-      "current_funding_annualized_%": 144.22,
-      "stability": 52,
-      "score": 14.1,
-      "volume_24h": 166503.42
+      "score": 17.66,
+      "volume_24h": 313457.84
     },
     {
       "ticker": "ORCL/USDC PERP",
       "marketId": "0x7f146984a5bc758c6fe98746b33e5f72061aac5b70a40127832493f387991105",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 11.68,
-      "avg_3d_annualized_%": 19.27,
+      "avg_7d_annualized_%": 12.78,
+      "avg_3d_annualized_%": 21.83,
       "avg_24h_annualized_%": 24.09,
       "current_funding_annualized_%": 24.09,
       "stability": 100,
-      "score": 11.68,
-      "volume_24h": 331088.09
+      "score": 12.78,
+      "volume_24h": 327109.07
+    },
+    {
+      "ticker": "ZK/USDC PERP",
+      "marketId": "0xc1c9bd65de01f3b58ec8a3912cfab088c57a79ab8b3108606d2d0d94e023bdb7",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -110.71,
+      "avg_3d_annualized_%": -21.76,
+      "avg_24h_annualized_%": -3.32,
+      "current_funding_annualized_%": 3.65,
+      "stability": 11,
+      "score": 12.18,
+      "volume_24h": 170463.68
+    },
+    {
+      "ticker": "FET/USDC PERP",
+      "marketId": "0x4cbc7740ef7390324d552a911947697fd4adb65af2583769c6bbec0b4a1cf320",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -51.58,
+      "avg_3d_annualized_%": 11.43,
+      "avg_24h_annualized_%": 4.09,
+      "current_funding_annualized_%": 3.65,
+      "stability": 22,
+      "score": 11.35,
+      "volume_24h": 218377.58
     },
     {
       "ticker": "CRV/USDC PERP",
       "marketId": "0xabe60a94f2fd0587ce3402ed92c54fb01cff152f0bfdb8edb4d0bb36effc9983",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -67.54,
-      "avg_3d_annualized_%": 15.81,
-      "avg_24h_annualized_%": -1.8,
+      "avg_7d_annualized_%": -58.52,
+      "avg_3d_annualized_%": 14.72,
+      "avg_24h_annualized_%": -1.79,
       "current_funding_annualized_%": 3.65,
-      "stability": 16,
-      "score": 10.81,
-      "volume_24h": 323889.58
-    },
-    {
-      "ticker": "DELL/USDC PERP",
-      "marketId": "0xa996e0f558e156c9e2b95b12f0dfab22398a3164b3bd8d8d89fe9a9899bae9dc",
-      "type": "RWA",
-      "avg_7d_annualized_%": 11.08,
-      "avg_3d_annualized_%": 7.74,
-      "avg_24h_annualized_%": 6.2,
-      "current_funding_annualized_%": 3.65,
-      "stability": 92,
-      "score": 10.19,
-      "volume_24h": 322555.51
+      "stability": 18,
+      "score": 10.53,
+      "volume_24h": 322826.29
     },
     {
       "ticker": "BCH/USDC PERP",
@@ -1203,16 +1215,28 @@
       "volume_24h": 294705.91
     },
     {
+      "ticker": "DELL/USDC PERP",
+      "marketId": "0xa996e0f558e156c9e2b95b12f0dfab22398a3164b3bd8d8d89fe9a9899bae9dc",
+      "type": "RWA",
+      "avg_7d_annualized_%": 10.1,
+      "avg_3d_annualized_%": 7.74,
+      "avg_24h_annualized_%": 7.06,
+      "current_funding_annualized_%": 3.65,
+      "stability": 95,
+      "score": 9.59,
+      "volume_24h": 322556.82
+    },
+    {
       "ticker": "VVV/USDC PERP",
       "marketId": "0xe51f13df270d7c335318a268812772a71c191130e192c031458074da75c520e8",
       "type": "CRYPTO",
       "avg_7d_annualized_%": 9.98,
       "avg_3d_annualized_%": 6.11,
-      "avg_24h_annualized_%": 11.46,
+      "avg_24h_annualized_%": 8.03,
       "current_funding_annualized_%": 3.65,
-      "stability": 90,
-      "score": 8.98,
-      "volume_24h": 326633.44
+      "stability": 94,
+      "score": 9.38,
+      "volume_24h": 324906.57
     },
     {
       "ticker": "ZETA/USDC PERP",
@@ -1227,27 +1251,27 @@
       "volume_24h": 273514.78
     },
     {
-      "ticker": "TSM/USDC PERP",
-      "marketId": "0xcc326ac576ada4eec03e33a9b95ad7fc45c0ea9f7a6385db3a7edb7f22542b35",
-      "type": "RWA",
-      "avg_7d_annualized_%": 9.63,
-      "avg_3d_annualized_%": 7.91,
-      "avg_24h_annualized_%": 3.65,
+      "ticker": "MU/USDC PERP",
+      "marketId": "0x1962f819332b5c66ce0bfe8fb12c4d623aeb310e57cefa838e581e49639b90cd",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 8.81,
+      "avg_3d_annualized_%": 6.05,
+      "avg_24h_annualized_%": 7.91,
       "current_funding_annualized_%": 3.65,
-      "stability": 88,
-      "score": 8.47,
-      "volume_24h": 0.0
+      "stability": 97,
+      "score": 8.55,
+      "volume_24h": 308756.68
     },
     {
       "ticker": "USUAL/USDC PERP",
       "marketId": "0xb00623441cebadd80325e83b4adf38f6065040825f20e20baef30f5d2cd29eab",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -15.46,
+      "avg_7d_annualized_%": -14.74,
       "avg_3d_annualized_%": -2.68,
       "avg_24h_annualized_%": -9.67,
       "current_funding_annualized_%": 3.65,
-      "stability": 54,
-      "score": 8.35,
+      "stability": 56,
+      "score": 8.25,
       "volume_24h": 261267.03
     },
     {
@@ -1263,6 +1287,18 @@
       "volume_24h": 295722.62
     },
     {
+      "ticker": "HOOD/USDC PERP",
+      "marketId": "0x34b37a03ba1f002f25aa804558972aaff44844088acc92b8dce61e8b2103a6f5",
+      "type": "RWA",
+      "avg_7d_annualized_%": -8.96,
+      "avg_3d_annualized_%": -26.38,
+      "avg_24h_annualized_%": -13.7,
+      "current_funding_annualized_%": -14.7,
+      "stability": 90,
+      "score": 8.06,
+      "volume_24h": 258221.49
+    },
+    {
       "ticker": "FLOW/USDC PERP",
       "marketId": "0x5a0d0e113ab96cf9e2abe318492e1d0191b9724fa6e9607faef62e832660a351",
       "type": "CRYPTO",
@@ -1275,16 +1311,40 @@
       "volume_24h": 64293.72
     },
     {
-      "ticker": "NIGHT/USDC PERP",
-      "marketId": "0xc8208842addf64101050b20da6eb3a123b67dee79b01e17dc6b47c7e70a5987d",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -18.7,
-      "avg_3d_annualized_%": -48.46,
-      "avg_24h_annualized_%": -161.87,
-      "current_funding_annualized_%": -547.5,
-      "stability": 42,
+      "ticker": "TSM/USDC PERP",
+      "marketId": "0xcc326ac576ada4eec03e33a9b95ad7fc45c0ea9f7a6385db3a7edb7f22542b35",
+      "type": "RWA",
+      "avg_7d_annualized_%": 8.53,
+      "avg_3d_annualized_%": 5.36,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 92,
       "score": 7.85,
-      "volume_24h": 1874.01
+      "volume_24h": 0.0
+    },
+    {
+      "ticker": "ORCA/USDC PERP",
+      "marketId": "0x22387f2e1d74261c539cd175b9af21fac2987ca232325ce608a7b746d33ee71a",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -30.42,
+      "avg_3d_annualized_%": -2.37,
+      "avg_24h_annualized_%": -6.53,
+      "current_funding_annualized_%": 3.65,
+      "stability": 25,
+      "score": 7.61,
+      "volume_24h": 147369.36
+    },
+    {
+      "ticker": "BTC/USDC PERP",
+      "marketId": "0x0ee7ca44147bab6ec81ac293b5fe7915488e612af59964b2d663d6008d861dee",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 8.28,
+      "avg_3d_annualized_%": 3.04,
+      "avg_24h_annualized_%": 5.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 90,
+      "score": 7.45,
+      "volume_24h": 11061352.3
     },
     {
       "ticker": "MNT/USDC PERP",
@@ -1311,28 +1371,16 @@
       "volume_24h": 192833.12
     },
     {
-      "ticker": "MU/USDC PERP",
-      "marketId": "0x1962f819332b5c66ce0bfe8fb12c4d623aeb310e57cefa838e581e49639b90cd",
+      "ticker": "CASHCAT/USDC PERP",
+      "marketId": "0x90b420b2cb46c532a1d82f589cd08735e1886dd5a59a60bb3a92a566b2e58f89",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 7.2,
-      "avg_3d_annualized_%": 8.33,
-      "avg_24h_annualized_%": 11.01,
-      "current_funding_annualized_%": 3.65,
-      "stability": 94,
-      "score": 6.77,
-      "volume_24h": 321057.47
-    },
-    {
-      "ticker": "SEI/USDC PERP",
-      "marketId": "0xacaafac6a484ac5a41a7f5914b1c01bff55ea40b67283746447ba29a949ed781",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 8.68,
-      "avg_3d_annualized_%": 5.74,
-      "avg_24h_annualized_%": -3.78,
-      "current_funding_annualized_%": 3.65,
-      "stability": 74,
-      "score": 6.42,
-      "volume_24h": 314479.49
+      "avg_7d_annualized_%": 18.98,
+      "avg_3d_annualized_%": 39.01,
+      "avg_24h_annualized_%": 109.75,
+      "current_funding_annualized_%": 547.5,
+      "stability": 34,
+      "score": 6.45,
+      "volume_24h": 4236.44
     },
     {
       "ticker": "BRETT/USDC PERP",
@@ -1347,28 +1395,16 @@
       "volume_24h": 32047.23
     },
     {
-      "ticker": "AERO/USDC PERP",
-      "marketId": "0xfbac3dccccd1197819933265cc4620d420dff9da0d4cf753b8649525603a1637",
+      "ticker": "ATOM/USDC PERP",
+      "marketId": "0x33353622e471d42f4e42334f0dc1f3b49738f18abf4c75b240d4f6ba5f2a52d8",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 21.17,
-      "avg_3d_annualized_%": 5.54,
-      "avg_24h_annualized_%": -1.13,
+      "avg_7d_annualized_%": 7.32,
+      "avg_3d_annualized_%": -4.82,
+      "avg_24h_annualized_%": -5.7,
       "current_funding_annualized_%": 3.65,
-      "stability": 30,
-      "score": 6.35,
-      "volume_24h": 292520.42
-    },
-    {
-      "ticker": "BTC/USDC PERP",
-      "marketId": "0x0ee7ca44147bab6ec81ac293b5fe7915488e612af59964b2d663d6008d861dee",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 7.99,
-      "avg_3d_annualized_%": 4.22,
-      "avg_24h_annualized_%": 2.25,
-      "current_funding_annualized_%": 11.95,
-      "stability": 79,
-      "score": 6.31,
-      "volume_24h": 8010759.03
+      "stability": 83,
+      "score": 6.08,
+      "volume_24h": 302985.26
     },
     {
       "ticker": "USELESS/USDC PERP",
@@ -1383,6 +1419,18 @@
       "volume_24h": 14460.78
     },
     {
+      "ticker": "FARTCOIN/USDC PERP",
+      "marketId": "0x380974121c05cc8cb6cf96d1536e4b92feee9bb850e613f0c8841bfc749a98fd",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -42.15,
+      "avg_3d_annualized_%": -1.86,
+      "avg_24h_annualized_%": 6.57,
+      "current_funding_annualized_%": 3.65,
+      "stability": 14,
+      "score": 5.9,
+      "volume_24h": 191944.46
+    },
+    {
       "ticker": "ORDI/USDC PERP",
       "marketId": "0x114594ae249be6902fbcee8f65048fb07a6aed3aeb3af4fb75d1204d82b195e6",
       "type": "CRYPTO",
@@ -1395,28 +1443,16 @@
       "volume_24h": 209107.72
     },
     {
-      "ticker": "ATOM/USDC PERP",
-      "marketId": "0x33353622e471d42f4e42334f0dc1f3b49738f18abf4c75b240d4f6ba5f2a52d8",
+      "ticker": "SEI/USDC PERP",
+      "marketId": "0xacaafac6a484ac5a41a7f5914b1c01bff55ea40b67283746447ba29a949ed781",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": 8.94,
-      "avg_3d_annualized_%": -4.82,
-      "avg_24h_annualized_%": -13.8,
+      "avg_7d_annualized_%": 9.18,
+      "avg_3d_annualized_%": 5.74,
+      "avg_24h_annualized_%": -1.76,
       "current_funding_annualized_%": 3.65,
-      "stability": 64,
-      "score": 5.72,
-      "volume_24h": 305425.65
-    },
-    {
-      "ticker": "POPCAT/USDC PERP",
-      "marketId": "0xf58bcf3fd958661227f8cad01066fd9ac902cad5a4f390f6408af4803019ec36",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -6.4,
-      "avg_3d_annualized_%": 3.99,
-      "avg_24h_annualized_%": 5.01,
-      "current_funding_annualized_%": 3.65,
-      "stability": 84,
-      "score": 5.38,
-      "volume_24h": 260648.5
+      "stability": 62,
+      "score": 5.69,
+      "volume_24h": 313861.77
     },
     {
       "ticker": "SHIB/USDC PERP",
@@ -1431,28 +1467,16 @@
       "volume_24h": 229663.03
     },
     {
-      "ticker": "USDJPY/USDC PERP",
-      "marketId": "0x3cdf314da4868b824697bca1f9d8ed349224e735d437c12cd59a6fadb7992501",
+      "ticker": "SPCX/USDC PERP",
+      "marketId": "0xaecae1d106b0b189785c9dd600290c94eaca5608d91334a726a1b00b95347edb",
       "type": "RWA",
-      "avg_7d_annualized_%": 5.12,
-      "avg_3d_annualized_%": 4.8,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 100,
-      "score": 5.12,
-      "volume_24h": 0.0
-    },
-    {
-      "ticker": "FARTCOIN/USDC PERP",
-      "marketId": "0x380974121c05cc8cb6cf96d1536e4b92feee9bb850e613f0c8841bfc749a98fd",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -42.15,
-      "avg_3d_annualized_%": -0.85,
-      "avg_24h_annualized_%": 6.57,
-      "current_funding_annualized_%": 3.65,
-      "stability": 12,
-      "score": 5.06,
-      "volume_24h": 191944.46
+      "avg_7d_annualized_%": 8.08,
+      "avg_3d_annualized_%": -3.79,
+      "avg_24h_annualized_%": 20.52,
+      "current_funding_annualized_%": 12.81,
+      "stability": 62,
+      "score": 5.01,
+      "volume_24h": 14856.29
     },
     {
       "ticker": "PENDLE/USDC PERP",
@@ -1467,6 +1491,18 @@
       "volume_24h": 293815.98
     },
     {
+      "ticker": "AERO/USDC PERP",
+      "marketId": "0xfbac3dccccd1197819933265cc4620d420dff9da0d4cf753b8649525603a1637",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 8.04,
+      "avg_3d_annualized_%": 5.54,
+      "avg_24h_annualized_%": -1.13,
+      "current_funding_annualized_%": 3.65,
+      "stability": 61,
+      "score": 4.9,
+      "volume_24h": 292520.42
+    },
+    {
       "ticker": "USTECH/USDC PERP",
       "marketId": "0x57d55fd4f27ebc19c453792a636a7471a473ab616e72c3949121684d5186fe3a",
       "type": "CRYPTO",
@@ -1479,16 +1515,16 @@
       "volume_24h": 333701.17
     },
     {
-      "ticker": "ORCA/USDC PERP",
-      "marketId": "0x22387f2e1d74261c539cd175b9af21fac2987ca232325ce608a7b746d33ee71a",
+      "ticker": "PONS/USDC PERP",
+      "marketId": "0x23c51abd136f48ebff02a01b6d08848888661294018e84a32e288fb1275e0c89",
       "type": "CRYPTO",
-      "avg_7d_annualized_%": -53.39,
-      "avg_3d_annualized_%": -2.37,
-      "avg_24h_annualized_%": -6.53,
+      "avg_7d_annualized_%": 4.82,
+      "avg_3d_annualized_%": 3.58,
+      "avg_24h_annualized_%": 6.03,
       "current_funding_annualized_%": 3.65,
-      "stability": 9,
-      "score": 4.81,
-      "volume_24h": 147369.36
+      "stability": 100,
+      "score": 4.82,
+      "volume_24h": 5358.21
     },
     {
       "ticker": "US500/USDC PERP",
@@ -1527,18 +1563,6 @@
       "volume_24h": 285825.88
     },
     {
-      "ticker": "AMZN/USDC PERP",
-      "marketId": "0x900c9ada2fe3445b44ef2fa3be01cf5eda1baee2ef57bc8b353a498912dcb6fe",
-      "type": "RWA",
-      "avg_7d_annualized_%": 4.54,
-      "avg_3d_annualized_%": 3.71,
-      "avg_24h_annualized_%": 6.75,
-      "current_funding_annualized_%": 3.65,
-      "stability": 99,
-      "score": 4.49,
-      "volume_24h": 311554.38
-    },
-    {
       "ticker": "XAG/USDC PERP",
       "marketId": "0x1efdfb318a59e7181007579eea4803f866ce5f6b100faf4428c15bb518a7ad3c",
       "type": "RWA",
@@ -1575,16 +1599,16 @@
       "volume_24h": 140312.53
     },
     {
-      "ticker": "HOOD/USDC PERP",
-      "marketId": "0x34b37a03ba1f002f25aa804558972aaff44844088acc92b8dce61e8b2103a6f5",
-      "type": "RWA",
-      "avg_7d_annualized_%": -7.89,
-      "avg_3d_annualized_%": -23.87,
-      "avg_24h_annualized_%": -25.44,
+      "ticker": "POPCAT/USDC PERP",
+      "marketId": "0xf58bcf3fd958661227f8cad01066fd9ac902cad5a4f390f6408af4803019ec36",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": -4.85,
+      "avg_3d_annualized_%": 3.99,
+      "avg_24h_annualized_%": 5.01,
       "current_funding_annualized_%": 3.65,
-      "stability": 56,
-      "score": 4.42,
-      "volume_24h": 258222.22
+      "stability": 91,
+      "score": 4.41,
+      "volume_24h": 260648.5
     },
     {
       "ticker": "BONK/USDC PERP",
@@ -1611,6 +1635,42 @@
       "volume_24h": 101382.3
     },
     {
+      "ticker": "AMZN/USDC PERP",
+      "marketId": "0x900c9ada2fe3445b44ef2fa3be01cf5eda1baee2ef57bc8b353a498912dcb6fe",
+      "type": "RWA",
+      "avg_7d_annualized_%": 4.54,
+      "avg_3d_annualized_%": 3.71,
+      "avg_24h_annualized_%": 7.91,
+      "current_funding_annualized_%": 3.65,
+      "stability": 93,
+      "score": 4.22,
+      "volume_24h": 310129.53
+    },
+    {
+      "ticker": "USDJPY/USDC PERP",
+      "marketId": "0x3cdf314da4868b824697bca1f9d8ed349224e735d437c12cd59a6fadb7992501",
+      "type": "RWA",
+      "avg_7d_annualized_%": 4.15,
+      "avg_3d_annualized_%": 4.8,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 100,
+      "score": 4.15,
+      "volume_24h": 0.0
+    },
+    {
+      "ticker": "MELI/USDC PERP",
+      "marketId": "0x1c39b7d10d77a2bf1e0bfbcb60d5ecb28ba37e0272610dd25a27a92f7a4cc47c",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 4.14,
+      "avg_3d_annualized_%": 4.5,
+      "avg_24h_annualized_%": 5.35,
+      "current_funding_annualized_%": 3.65,
+      "stability": 100,
+      "score": 4.14,
+      "volume_24h": 6729.82
+    },
+    {
       "ticker": "CHTR/USDC PERP",
       "marketId": "0xee6369f6491efb64497e9468865951977c06ba1be73b96fcff1aa125ef7d42d8",
       "type": "CRYPTO",
@@ -1633,18 +1693,6 @@
       "stability": 100,
       "score": 4.14,
       "volume_24h": 0.0
-    },
-    {
-      "ticker": "PONS/USDC PERP",
-      "marketId": "0x23c51abd136f48ebff02a01b6d08848888661294018e84a32e288fb1275e0c89",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 4.82,
-      "avg_3d_annualized_%": 11.67,
-      "avg_24h_annualized_%": 6.03,
-      "current_funding_annualized_%": 3.65,
-      "stability": 85,
-      "score": 4.1,
-      "volume_24h": 5358.21
     },
     {
       "ticker": "MEW/USDC PERP",
@@ -1675,23 +1723,11 @@
       "marketId": "0x5d16a48b89e9671bcbb484bbeb196af7f5b98e86c0fb673a7e296ef6dc0507f9",
       "type": "RWA",
       "avg_7d_annualized_%": 4.02,
-      "avg_3d_annualized_%": 3.89,
+      "avg_3d_annualized_%": 3.48,
       "avg_24h_annualized_%": 3.65,
       "current_funding_annualized_%": 3.65,
       "stability": 100,
       "score": 4.02,
-      "volume_24h": 0.0
-    },
-    {
-      "ticker": "MELI/USDC PERP",
-      "marketId": "0x1c39b7d10d77a2bf1e0bfbcb60d5ecb28ba37e0272610dd25a27a92f7a4cc47c",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 4.01,
-      "avg_3d_annualized_%": 4.22,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 100,
-      "score": 4.01,
       "volume_24h": 0.0
     },
     {
@@ -1728,18 +1764,6 @@
       "current_funding_annualized_%": 3.65,
       "stability": 100,
       "score": 3.88,
-      "volume_24h": 0.0
-    },
-    {
-      "ticker": "CASHCAT/USDC PERP",
-      "marketId": "0x90b420b2cb46c532a1d82f589cd08735e1886dd5a59a60bb3a92a566b2e58f89",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 3.82,
-      "avg_3d_annualized_%": 3.64,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 100,
-      "score": 3.82,
       "volume_24h": 0.0
     },
     {
@@ -1819,7 +1843,7 @@
       "marketId": "0xf3e0dc431ff205ec284d3717fcb8678f8a89fd43140e4d9510e7197a34abbaeb",
       "type": "CRYPTO",
       "avg_7d_annualized_%": 3.77,
-      "avg_3d_annualized_%": 3.93,
+      "avg_3d_annualized_%": 3.65,
       "avg_24h_annualized_%": 3.65,
       "current_funding_annualized_%": 3.65,
       "stability": 100,
@@ -1941,10 +1965,10 @@
       "avg_7d_annualized_%": 3.66,
       "avg_3d_annualized_%": 3.68,
       "avg_24h_annualized_%": 3.69,
-      "current_funding_annualized_%": 3.65,
+      "current_funding_annualized_%": 4.72,
       "stability": 100,
       "score": 3.66,
-      "volume_24h": 511703.22
+      "volume_24h": 695974.14
     },
     {
       "ticker": "GILD/USDC PERP",
@@ -2523,6 +2547,18 @@
       "volume_24h": 0.0
     },
     {
+      "ticker": "BABA/USDC PERP",
+      "marketId": "0x986dd7282f10822507f4e02629e9190227aa517b0abb3877b1ad41c9be347e99",
+      "type": "RWA",
+      "avg_7d_annualized_%": 3.65,
+      "avg_3d_annualized_%": 3.65,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 100,
+      "score": 3.65,
+      "volume_24h": 0.0
+    },
+    {
       "ticker": "PEP/USDC PERP",
       "marketId": "0x9c1577acebf44e418ef01fca77c5b48893064d96e67c75dca25c825235625005",
       "type": "RWA",
@@ -2955,18 +2991,6 @@
       "volume_24h": 0.0
     },
     {
-      "ticker": "BABA/USDC PERP",
-      "marketId": "0x986dd7282f10822507f4e02629e9190227aa517b0abb3877b1ad41c9be347e99",
-      "type": "RWA",
-      "avg_7d_annualized_%": 3.54,
-      "avg_3d_annualized_%": 3.65,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 100,
-      "score": 3.54,
-      "volume_24h": 0.0
-    },
-    {
       "ticker": "SMCI/USDC PERP",
       "marketId": "0x7dbdd2dbb1644103caf6a6629940f89c6c7c4485a7d22a561a00ad725be58c26",
       "type": "RWA",
@@ -2989,6 +3013,18 @@
       "stability": 100,
       "score": 3.48,
       "volume_24h": 0.0
+    },
+    {
+      "ticker": "ETH/USDC PERP",
+      "marketId": "0xe9c90a90ec75194ba9693f12b58a88a06937599e00c2adbc565a7b1a6ffbe4ed",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 3.91,
+      "avg_3d_annualized_%": 2.01,
+      "avg_24h_annualized_%": 3.2,
+      "current_funding_annualized_%": 6.37,
+      "stability": 89,
+      "score": 3.48,
+      "volume_24h": 2366941.16
     },
     {
       "ticker": "GALA/USDC PERP",
@@ -3051,18 +3087,6 @@
       "volume_24h": 321265.71
     },
     {
-      "ticker": "SPCX/USDC PERP",
-      "marketId": "0xaecae1d106b0b189785c9dd600290c94eaca5608d91334a726a1b00b95347edb",
-      "type": "RWA",
-      "avg_7d_annualized_%": 6.86,
-      "avg_3d_annualized_%": -5.65,
-      "avg_24h_annualized_%": 25.86,
-      "current_funding_annualized_%": 48.18,
-      "stability": 44,
-      "score": 3.02,
-      "volume_24h": 1336.69
-    },
-    {
       "ticker": "SKL/USDC PERP",
       "marketId": "0x653cd025c8b47c3b565b736f9b5aefbae8a9ad139f4ea27dc75e5bed5b8e3991",
       "type": "CRYPTO",
@@ -3087,6 +3111,18 @@
       "volume_24h": 186066.66
     },
     {
+      "ticker": "LIT/USDC PERP",
+      "marketId": "0xaf9b7151b790c5e3b7b449674b336c3caa197d50dd63f3dba29c168db696dc37",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 2.94,
+      "avg_3d_annualized_%": 4.33,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 100,
+      "score": 2.94,
+      "volume_24h": 0.0
+    },
+    {
       "ticker": "ETHFI/USDC PERP",
       "marketId": "0x341ff04d0bb6185d78a0f427fa06fda7599d98a04d2d6df4fa17d8b50ef0fbc4",
       "type": "CRYPTO",
@@ -3097,6 +3133,18 @@
       "stability": 100,
       "score": 2.91,
       "volume_24h": 0.0
+    },
+    {
+      "ticker": "MSFT/USDC PERP",
+      "marketId": "0x06762bf31ba2a80e0e60ebf85b0895de582e55bfe7f2b49f3e503a1c1bbf3feb",
+      "type": "RWA",
+      "avg_7d_annualized_%": 2.85,
+      "avg_3d_annualized_%": 1.9,
+      "avg_24h_annualized_%": 2.58,
+      "current_funding_annualized_%": 3.65,
+      "stability": 100,
+      "score": 2.85,
+      "volume_24h": 323887.12
     },
     {
       "ticker": "SCR/USDC PERP",
@@ -3121,18 +3169,6 @@
       "stability": 100,
       "score": 2.65,
       "volume_24h": 0.0
-    },
-    {
-      "ticker": "FET/USDC PERP",
-      "marketId": "0x4cbc7740ef7390324d552a911947697fd4adb65af2583769c6bbec0b4a1cf320",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": -51.58,
-      "avg_3d_annualized_%": -1.46,
-      "avg_24h_annualized_%": 4.87,
-      "current_funding_annualized_%": 3.65,
-      "stability": 5,
-      "score": 2.58,
-      "volume_24h": 219214.79
     },
     {
       "ticker": "DEXE/USDC PERP",
@@ -3193,6 +3229,18 @@
       "stability": 100,
       "score": 2.27,
       "volume_24h": 308054.45
+    },
+    {
+      "ticker": "NVDA/USDC PERP",
+      "marketId": "0xb9d9202c588e860382c96aee096f9655fce339f6b51833a939a37d2437080c17",
+      "type": "RWA",
+      "avg_7d_annualized_%": -3.04,
+      "avg_3d_annualized_%": -15.86,
+      "avg_24h_annualized_%": -5.05,
+      "current_funding_annualized_%": -24.09,
+      "stability": 68,
+      "score": 2.07,
+      "volume_24h": 223009.27
     },
     {
       "ticker": "IMX/USDC PERP",
@@ -3265,18 +3313,6 @@
       "stability": 81,
       "score": 1.73,
       "volume_24h": 123980.8
-    },
-    {
-      "ticker": "LIT/USDC PERP",
-      "marketId": "0xaf9b7151b790c5e3b7b449674b336c3caa197d50dd63f3dba29c168db696dc37",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 1.77,
-      "avg_3d_annualized_%": 4.33,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 98,
-      "score": 1.73,
-      "volume_24h": 0.0
     },
     {
       "ticker": "GMX/USDC PERP",
@@ -3363,30 +3399,6 @@
       "volume_24h": 258229.55
     },
     {
-      "ticker": "ETH/USDC PERP",
-      "marketId": "0xe9c90a90ec75194ba9693f12b58a88a06937599e00c2adbc565a7b1a6ffbe4ed",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 3.14,
-      "avg_3d_annualized_%": 2.23,
-      "avg_24h_annualized_%": -0.6,
-      "current_funding_annualized_%": 10.81,
-      "stability": 34,
-      "score": 1.07,
-      "volume_24h": 3192229.82
-    },
-    {
-      "ticker": "MON/USDC PERP",
-      "marketId": "0xa99b7df8fb57c69086a69f5900644801c45f949004924105a6f66b80684a5e28",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 1.28,
-      "avg_3d_annualized_%": -3.78,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 76,
-      "score": 0.97,
-      "volume_24h": 0.0
-    },
-    {
       "ticker": "PYTH/USDC PERP",
       "marketId": "0xeabd12f086431eca9a5d8253119cd751af5751c4e580013ad0422a1b92010f89",
       "type": "CRYPTO",
@@ -3404,11 +3416,23 @@
       "type": "CRYPTO",
       "avg_7d_annualized_%": -1.63,
       "avg_3d_annualized_%": -7.05,
-      "avg_24h_annualized_%": -1.92,
+      "avg_24h_annualized_%": 2.17,
       "current_funding_annualized_%": 3.65,
-      "stability": 58,
-      "score": 0.95,
-      "volume_24h": 321958.48
+      "stability": 59,
+      "score": 0.96,
+      "volume_24h": 319666.04
+    },
+    {
+      "ticker": "COST/USDC PERP",
+      "marketId": "0x1cce6782c0477f46ef1ca79a3ee17a823c50ee5274a89ff3011db731dcd39971",
+      "type": "RWA",
+      "avg_7d_annualized_%": 0.97,
+      "avg_3d_annualized_%": 3.51,
+      "avg_24h_annualized_%": 3.65,
+      "current_funding_annualized_%": 3.65,
+      "stability": 91,
+      "score": 0.88,
+      "volume_24h": 0.0
     },
     {
       "ticker": "STX/USDC PERP",
@@ -3447,18 +3471,6 @@
       "volume_24h": 158187.09
     },
     {
-      "ticker": "EIGEN/USDC PERP",
-      "marketId": "0x394ba530f29bb10facdbc1eae4f42e20b6a8af4f0d3a4bf7ae233be74ef7afa8",
-      "type": "CRYPTO",
-      "avg_7d_annualized_%": 1.14,
-      "avg_3d_annualized_%": -0.42,
-      "avg_24h_annualized_%": -2.84,
-      "current_funding_annualized_%": 3.65,
-      "stability": 55,
-      "score": 0.63,
-      "volume_24h": 297484.99
-    },
-    {
       "ticker": "LINEA/USDC PERP",
       "marketId": "0x0fa0aa3c7d60f47b448db2d51a47eb9e9cd85682ee8100123b481aa908f32afb",
       "type": "CRYPTO",
@@ -3469,6 +3481,18 @@
       "stability": 66,
       "score": 0.62,
       "volume_24h": 285781.9
+    },
+    {
+      "ticker": "EIGEN/USDC PERP",
+      "marketId": "0x394ba530f29bb10facdbc1eae4f42e20b6a8af4f0d3a4bf7ae233be74ef7afa8",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 1.14,
+      "avg_3d_annualized_%": -0.42,
+      "avg_24h_annualized_%": 1.41,
+      "current_funding_annualized_%": 3.65,
+      "stability": 49,
+      "score": 0.56,
+      "volume_24h": 296879.51
     },
     {
       "ticker": "ILV/USDC PERP",
@@ -3579,6 +3603,18 @@
       "volume_24h": 225296.51
     },
     {
+      "ticker": "MON/USDC PERP",
+      "marketId": "0xa99b7df8fb57c69086a69f5900644801c45f949004924105a6f66b80684a5e28",
+      "type": "CRYPTO",
+      "avg_7d_annualized_%": 0.32,
+      "avg_3d_annualized_%": -6.02,
+      "avg_24h_annualized_%": -3.06,
+      "current_funding_annualized_%": 3.65,
+      "stability": 56,
+      "score": 0.18,
+      "volume_24h": 1049.49
+    },
+    {
       "ticker": "MANA/USDC PERP",
       "marketId": "0xf64cde65f060b1e7d0e85daa5560c79d249ae5934bf5a82744575a4d0d8227e8",
       "type": "CRYPTO",
@@ -3615,30 +3651,6 @@
       "volume_24h": 286647.94
     },
     {
-      "ticker": "COST/USDC PERP",
-      "marketId": "0x1cce6782c0477f46ef1ca79a3ee17a823c50ee5274a89ff3011db731dcd39971",
-      "type": "RWA",
-      "avg_7d_annualized_%": -0.19,
-      "avg_3d_annualized_%": 3.51,
-      "avg_24h_annualized_%": 3.65,
-      "current_funding_annualized_%": 3.65,
-      "stability": 62,
-      "score": 0.12,
-      "volume_24h": 0.0
-    },
-    {
-      "ticker": "NVDA/USDC PERP",
-      "marketId": "0xb9d9202c588e860382c96aee096f9655fce339f6b51833a939a37d2437080c17",
-      "type": "RWA",
-      "avg_7d_annualized_%": -0.46,
-      "avg_3d_annualized_%": -11.87,
-      "avg_24h_annualized_%": 0.6,
-      "current_funding_annualized_%": -24.09,
-      "stability": 26,
-      "score": 0.12,
-      "volume_24h": 234854.1
-    },
-    {
       "ticker": "TURBO/USDC PERP",
       "marketId": "0xa8c31843f581b78f392eaa8a9637b3f90cd12c6123444f4cd4ebc5ce9a1df389",
       "type": "CRYPTO",
@@ -3661,18 +3673,6 @@
       "stability": 54,
       "score": 0.02,
       "volume_24h": 344828.85
-    },
-    {
-      "ticker": "MSFT/USDC PERP",
-      "marketId": "0x06762bf31ba2a80e0e60ebf85b0895de582e55bfe7f2b49f3e503a1c1bbf3feb",
-      "type": "RWA",
-      "avg_7d_annualized_%": 1.38,
-      "avg_3d_annualized_%": 1.64,
-      "avg_24h_annualized_%": -0.48,
-      "current_funding_annualized_%": 21.72,
-      "stability": 1,
-      "score": 0.01,
-      "volume_24h": 326497.72
     },
     {
       "ticker": "CELO/USDC PERP",
